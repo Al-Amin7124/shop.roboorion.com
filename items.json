@@ -1998,11 +1998,11 @@
     "brand": "EVE Energy",
     "price": "BDT 270",
     "original_price": "BDT 590",
-    "in_stock": true,
+    "in_stock": false,
     "weight": 70,
     "stock": 9,
     "sold": 67,
-    "limitedStock": true,
+    "limitedStock": false,
     "wholesale_price": "",
     "moq": 1
   },
