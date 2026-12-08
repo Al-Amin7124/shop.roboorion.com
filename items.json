@@ -1,5 +1,30 @@
 [
   {
+    "id": "RBO-1564",
+    "title": "4V 40W White COB LED Panel 88x53mm (117 LED)",
+    "url": "products/1564-4v-40w-white-cob-led-panel-88x53mm-117-led-robo-orion-bangladesh.html",
+    "image": "img/product/1564-4v-40w-white-cob-led-panel-88x53mm-117-led-robo-orion-bangladesh.jpg",
+    "alt": "4V 40W White COB LED Panel 88x53mm (117 LED)",
+    "categories": [
+      "leds",
+      "led-strips",
+      "diy-kits"
+    ],
+    "discount": "Save BDT 30",
+    "rating": 5,
+    "reviews": 17,
+    "brand": "Robo Orion",
+    "price": "BDT 65",
+    "original_price": "BDT 95",
+    "in_stock": true,
+    "weight": 0.02,
+    "stock": 250,
+    "sold": 0,
+    "limitedStock": false,
+    "wholesale_price": "",
+    "moq": 1
+  },
+  {
     "id": "RBO-1563",
     "title": "4V 20W White COB LED Panel 108x45mm (58 LED)",
     "url": "products/1563-4v-20w-white-cob-led-panel-108x45mm-58-led-robo-orion-bangladesh.html",
@@ -17,8 +42,8 @@
     "price": "BDT 55",
     "original_price": "BDT 70",
     "in_stock": true,
-    "weight": 0.02,
-    "stock": 250,
+    "weight": 0,
+    "stock": 0,
     "sold": 0,
     "limitedStock": false,
     "wholesale_price": "",
