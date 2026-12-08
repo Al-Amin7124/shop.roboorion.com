@@ -150,7 +150,7 @@
     "in_stock": true,
     "weight": 0,
     "stock": 46,
-    "sold": 3,
+    "sold": 4,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -308,7 +308,7 @@
     "original_price": "BDT 15",
     "in_stock": true,
     "weight": 5,
-    "stock": 13,
+    "stock": 3,
     "sold": 7,
     "limitedStock": false,
     "wholesale_price": "",
@@ -361,7 +361,7 @@
     "in_stock": true,
     "weight": 10,
     "stock": 20,
-    "sold": 14,
+    "sold": 15,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -386,7 +386,7 @@
     "in_stock": true,
     "weight": 10,
     "stock": 21,
-    "sold": 13,
+    "sold": 14,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -791,7 +791,7 @@
     "in_stock": true,
     "weight": 45,
     "stock": 260,
-    "sold": 135,
+    "sold": 140,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -913,7 +913,7 @@
     "in_stock": true,
     "weight": 25,
     "stock": 47,
-    "sold": 6,
+    "sold": 8,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -1133,7 +1133,7 @@
     "in_stock": true,
     "weight": 3,
     "stock": 66,
-    "sold": 33,
+    "sold": 34,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -2746,7 +2746,7 @@
     "in_stock": false,
     "weight": 2,
     "stock": 0,
-    "sold": 4,
+    "sold": 5,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -3243,7 +3243,7 @@
     "in_stock": false,
     "weight": 150,
     "stock": 0,
-    "sold": 0,
+    "sold": 1,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -3490,7 +3490,7 @@
     "in_stock": true,
     "weight": 1,
     "stock": 29,
-    "sold": 59,
+    "sold": 61,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -6405,7 +6405,7 @@
     "sales_count": 5,
     "weight": 2,
     "stock": 8,
-    "sold": 70,
+    "sold": 72,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -6529,7 +6529,7 @@
     "sales_count": 4,
     "weight": 1,
     "stock": 26,
-    "sold": 54,
+    "sold": 56,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -6554,7 +6554,7 @@
     "sales_count": 4,
     "weight": 1,
     "stock": 28,
-    "sold": 40,
+    "sold": 42,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -6677,7 +6677,7 @@
     "sales_count": 6,
     "weight": 1,
     "stock": 169,
-    "sold": 80,
+    "sold": 82,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -6879,7 +6879,7 @@
     "original_price": "BDT 120",
     "in_stock": true,
     "weight": 5,
-    "stock": 7,
+    "stock": 1,
     "sales_count": 1,
     "sold": 7,
     "limitedStock": false,
@@ -7034,7 +7034,7 @@
     "in_stock": true,
     "weight": 290,
     "stock": 30,
-    "sold": 60,
+    "sold": 68,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
@@ -7656,7 +7656,7 @@
     "in_stock": true,
     "sales_count": 3,
     "stock": 18,
-    "sold": 57,
+    "sold": 58,
     "weight": 0,
     "limitedStock": true,
     "wholesale_price": "",
@@ -7888,7 +7888,7 @@
     "sales_count": 3,
     "weight": 15,
     "stock": 6,
-    "sold": 10,
+    "sold": 11,
     "limitedStock": false,
     "wholesale_price": "",
     "moq": 1
@@ -8045,7 +8045,7 @@
     "in_stock": true,
     "weight": 5,
     "stock": -2,
-    "sold": 57,
+    "sold": 59,
     "limitedStock": false,
     "wholesale_price": "",
     "moq": 1
@@ -9859,7 +9859,7 @@
     "sales_count": 7,
     "weight": 5,
     "stock": 21,
-    "sold": 39,
+    "sold": 40,
     "limitedStock": false,
     "wholesale_price": "",
     "moq": 1
