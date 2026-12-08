@@ -7055,10 +7055,10 @@
     "brand": "Generic",
     "price": "BDT 270",
     "original_price": "BDT 380",
-    "in_stock": false,
+    "in_stock": true,
     "weight": 100,
     "sold": 28,
-    "stock": 0,
+    "stock": 70,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
