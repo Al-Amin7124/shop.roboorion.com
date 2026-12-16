@@ -10102,7 +10102,7 @@
     "brand": "Undefined",
     "price": "BDT 370",
     "original_price": "BDT 600",
-    "in_stock": true,
+    "in_stock": false,
     "stock": 0,
     "sold": 2,
     "weight": 0,
