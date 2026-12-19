@@ -1,5 +1,32 @@
 [
   {
+    "id": "RBO-1566",
+    "title": "DMEGC 18650 3000mAh 10C 30A High Discharge Battery Cell",
+    "url": "products/1566-dmegc-18650-3000mah-10c-30a-high-discharge-battery-cell-robo-orion-bangladesh.html",
+    "image": "img/product/1566-dmegc-18650-3000mah-10c-30a-high-discharge-battery-cell-robo-orion-bangladesh.jpg",
+    "alt": "DMEGC 18650 3000mAh 10C 30A High Discharge Battery Cell",
+    "categories": [
+      "18650-batteries",
+      "drone-batteries",
+      "lithium-batteries",
+      "battery-packs",
+      "diy-kits"
+    ],
+    "discount": "Save BDT 170",
+    "rating": 5,
+    "reviews": 19,
+    "brand": "DMEGC",
+    "price": "BDT 320",
+    "original_price": "BDT 490",
+    "in_stock": false,
+    "weight": 50,
+    "stock": 0,
+    "sold": 0,
+    "limitedStock": true,
+    "wholesale_price": "",
+    "moq": 1
+  },
+  {
     "id": "RBO-1565",
     "title": "4V 30W Dual Color COB LED Panel 89x40mm (84 LED)",
     "url": "products/1565-4v-30w-dual-color-cob-led-panel-89x40mm-84-led-robo-orion-bangladesh.html",
