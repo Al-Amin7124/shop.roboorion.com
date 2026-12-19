@@ -1,5 +1,32 @@
 [
   {
+    "id": "RBO-1567",
+    "title": "DMEGC 21700 5000mAh 5C 25A High Discharge Battery Cell",
+    "url": "products/1567-dmegc-21700-5000mah-5c-25a-high-discharge-battery-cell-robo-orion-bangladesh.html",
+    "image": "img/product/1567-dmegc-21700-5000mah-5c-25a-high-discharge-battery-cell-robo-orion-bangladesh.jpg",
+    "alt": "DMEGC 21700 5000mAh 5C 25A High Discharge Battery Cell",
+    "categories": [
+      "drone-batteries",
+      "lithium-batteries",
+      "battery-packs",
+      "power-supply",
+      "diy-kits"
+    ],
+    "discount": "Save BDT 200",
+    "rating": 5,
+    "reviews": 17,
+    "brand": "DMEGC",
+    "price": "BDT 390",
+    "original_price": "BDT 590",
+    "in_stock": false,
+    "weight": 73,
+    "stock": 0,
+    "sold": 0,
+    "limitedStock": true,
+    "wholesale_price": "",
+    "moq": 1
+  },
+  {
     "id": "RBO-1566",
     "title": "DMEGC 18650 3000mAh 10C 30A High Discharge Battery Cell",
     "url": "products/1566-dmegc-18650-3000mah-10c-30a-high-discharge-battery-cell-robo-orion-bangladesh.html",
