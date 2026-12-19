@@ -1,5 +1,32 @@
 [
   {
+    "id": "RBO-1568",
+    "title": "Lishen 21700 5000mAh 9C 45A High Discharge Battery Cell",
+    "url": "products/1568-lishen-21700-5000mah-9c-45a-high-discharge-battery-cell-robo-orion-bangladesh.html",
+    "image": "img/product/1568-lishen-21700-5000mah-9c-45a-high-discharge-battery-cell-robo-orion-bangladesh.jpg",
+    "alt": "Lishen 21700 5000mAh 9C 45A High Discharge Battery Cell",
+    "categories": [
+      "drone-batteries",
+      "lithium-batteries",
+      "battery-packs",
+      "power-supply",
+      "diy-kits"
+    ],
+    "discount": "Save BDT 440",
+    "rating": 5,
+    "reviews": 23,
+    "brand": "Lishen",
+    "price": "BDT 450",
+    "original_price": "BDT 890",
+    "in_stock": true,
+    "weight": 73,
+    "stock": 120,
+    "sold": 0,
+    "limitedStock": true,
+    "wholesale_price": "",
+    "moq": 1
+  },
+  {
     "id": "RBO-1567",
     "title": "DMEGC 21700 5000mAh 5C 25A High Discharge Battery Cell",
     "url": "products/1567-dmegc-21700-5000mah-5c-25a-high-discharge-battery-cell-robo-orion-bangladesh.html",
