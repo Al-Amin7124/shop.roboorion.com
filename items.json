@@ -1,27 +1,29 @@
 [
   {
-  "id": "RBO-1570",
-  "title": "Mini 560 Pro 5A Step-Down DC-DC Buck Converter Module",
-  "url": "products/1570-mini-560-pro-5a-step-down-dc-dc-buck-converter-module-robo-orion-bangladesh.html",
-  "image": "img/product/1570-mini-560-pro-5a-step-down-dc-dc-buck-converter-module-robo-orion-bangladesh.jpg",
-  "alt": "Mini 560 Pro 5A Step-Down DC-DC Buck Converter Module",
-  "categories": [
-    "converter-modules",
-    "power-supply",
-    "diy-kits"
-  ],
-  "discount": "Save BDT 60",
-  "rating": 5,
-  "reviews": 21,
-  "brand": "Robo Orion",
-  "price": "BDT 120",
-  "original_price": "BDT 180",
-  "in_stock": true,
-  "weight": 0.01,
-  "stock": 200,
-  "sold": 0,
-  "limitedStock": false
-},
+    "id": "RBO-1570",
+    "title": "Mini 560 Pro 5A Step-Down DC-DC Buck Converter Module",
+    "url": "products/1570-mini-560-pro-5a-step-down-dc-dc-buck-converter-module-robo-orion-bangladesh.html",
+    "image": "img/product/1570-mini-560-pro-5a-step-down-dc-dc-buck-converter-module-robo-orion-bangladesh.jpg",
+    "alt": "Mini 560 Pro 5A Step-Down DC-DC Buck Converter Module",
+    "categories": [
+      "converter-modules",
+      "power-supply",
+      "diy-kits"
+    ],
+    "discount": "Save BDT 60",
+    "rating": 5,
+    "reviews": 21,
+    "brand": "Robo Orion",
+    "price": "BDT 120",
+    "original_price": "BDT 180",
+    "in_stock": true,
+    "weight": 0,
+    "stock": 0,
+    "sold": 0,
+    "limitedStock": false,
+    "wholesale_price": "",
+    "moq": 1
+  },
   {
     "id": "RBO-1569",
     "title": "Mini 560 5A Step-Down DC-DC Buck Converter Module",
