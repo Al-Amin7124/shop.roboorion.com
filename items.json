@@ -1,5 +1,53 @@
 [
   {
+  "id": "RBO-1570",
+  "title": "Mini 560 Pro 5A Step-Down DC-DC Buck Converter Module",
+  "url": "products/1570-mini-560-pro-5a-step-down-dc-dc-buck-converter-module-robo-orion-bangladesh.html",
+  "image": "img/product/1570-mini-560-pro-5a-step-down-dc-dc-buck-converter-module-robo-orion-bangladesh.jpg",
+  "alt": "Mini 560 Pro 5A Step-Down DC-DC Buck Converter Module",
+  "categories": [
+    "converter-modules",
+    "power-supply",
+    "diy-kits"
+  ],
+  "discount": "Save BDT 60",
+  "rating": 5,
+  "reviews": 21,
+  "brand": "Robo Orion",
+  "price": "BDT 120",
+  "original_price": "BDT 180",
+  "in_stock": true,
+  "weight": 0.01,
+  "stock": 200,
+  "sold": 0,
+  "limitedStock": false
+},
+  {
+    "id": "RBO-1569",
+    "title": "Mini 560 5A Step-Down DC-DC Buck Converter Module",
+    "url": "products/1569-mini-560-5a-step-down-dc-dc-buck-converter-module-robo-orion-bangladesh.html",
+    "image": "img/product/1569-mini-560-5a-step-down-dc-dc-buck-converter-module-robo-orion-bangladesh.jpg",
+    "alt": "Mini 560 5A Step-Down DC-DC Buck Converter Module",
+    "categories": [
+      "converter-modules",
+      "power-supply",
+      "diy-kits"
+    ],
+    "discount": "Save BDT 45",
+    "rating": 5,
+    "reviews": 18,
+    "brand": "Robo Orion",
+    "price": "BDT 85",
+    "original_price": "BDT 130",
+    "in_stock": false,
+    "weight": 0,
+    "stock": 0,
+    "sold": 0,
+    "limitedStock": true,
+    "wholesale_price": "",
+    "moq": 1
+  },
+  {
     "id": "RBO-1568",
     "title": "Lishen 21700 5000mAh 9C 45A High Discharge Battery Cell",
     "url": "products/1568-lishen-21700-5000mah-9c-45a-high-discharge-battery-cell-robo-orion-bangladesh.html",
