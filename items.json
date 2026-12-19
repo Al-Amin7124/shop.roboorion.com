@@ -16,11 +16,11 @@
     "brand": "Robo Orion",
     "price": "BDT 120",
     "original_price": "BDT 180",
-    "in_stock": true,
+    "in_stock": false,
     "weight": 0,
     "stock": 0,
     "sold": 0,
-    "limitedStock": false,
+    "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
   },
