@@ -1,5 +1,30 @@
 [
   {
+    "id": "RBO-1571",
+    "title": "AMS1117 5V Step-Down Voltage Regulator Module",
+    "url": "products/1571-ams1117-5v-step-down-voltage-regulator-module-robo-orion-bangladesh.html",
+    "image": "img/product/1571-ams1117-5v-step-down-voltage-regulator-module-robo-orion-bangladesh.jpg",
+    "alt": "AMS1117 5V Step-Down Voltage Regulator Module",
+    "categories": [
+      "converter-modules",
+      "power-supply",
+      "diy-kits"
+    ],
+    "discount": "Save BDT 25",
+    "rating": 5,
+    "reviews": 14,
+    "brand": "Robo Orion",
+    "price": "BDT 30",
+    "original_price": "BDT 55",
+    "in_stock": true,
+    "weight": 0,
+    "stock": 0,
+    "sold": 0,
+    "limitedStock": false,
+    "wholesale_price": "",
+    "moq": 1
+  },
+  {
     "id": "RBO-1570",
     "title": "Mini 560 Pro 5A Step-Down DC-DC Buck Converter Module",
     "url": "products/1570-mini-560-pro-5a-step-down-dc-dc-buck-converter-module-robo-orion-bangladesh.html",
