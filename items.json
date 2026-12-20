@@ -1,5 +1,29 @@
 [
   {
+  "id": "RBO-1572",
+  "title": "0.28 Inch Mini Digital DC Voltmeter Display (Blue)",
+  "url": "products/1572-0-28-inch-mini-digital-dc-voltmeter-display-blue-robo-orion-bangladesh.html",
+  "image": "img/product/1572-0-28-inch-mini-digital-dc-voltmeter-display-blue-robo-orion-bangladesh.jpg",
+  "alt": "0.28 Inch Mini Digital DC Voltmeter Display (Blue)",
+  "categories": [
+    "7-segment",
+    "multimeters",
+    "power-supply",
+    "diy-kits"
+  ],
+  "discount": "Save BDT 25",
+  "rating": 5,
+  "reviews": 13,
+  "brand": "Robo Orion",
+  "price": "BDT 60",
+  "original_price": "BDT 85",
+  "in_stock": true,
+  "weight": 0.01,
+  "stock": 200,
+  "sold": 0,
+  "limitedStock": false
+},
+  {
     "id": "RBO-1571",
     "title": "AMS1117 5V Step-Down Voltage Regulator Module",
     "url": "products/1571-ams1117-5v-step-down-voltage-regulator-module-robo-orion-bangladesh.html",
@@ -16,11 +40,11 @@
     "brand": "Robo Orion",
     "price": "BDT 30",
     "original_price": "BDT 55",
-    "in_stock": true,
+    "in_stock": false,
     "weight": 0,
     "stock": 0,
     "sold": 0,
-    "limitedStock": false,
+    "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
   },
@@ -6107,7 +6131,7 @@
     "in_stock": false,
     "sold": 1,
     "weight": 0,
-    "stock": -1,
+    "stock": 0,
     "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
