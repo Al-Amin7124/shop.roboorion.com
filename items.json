@@ -1,9 +1,9 @@
 [
   {
-    "id": "RBO-1572",
+    "id": "RBO-1573",
     "title": "Digital Thermometer Module with External Cable Sensor",
-    "url": "products/1572-digital-thermometer-module-with-external-cable-sensor-robo-orion-bangladesh.html",
-    "image": "img/product/1572-digital-thermometer-module-with-external-cable-sensor-robo-orion-bangladesh.jpg",
+    "url": "products/1573-digital-thermometer-module-with-external-cable-sensor-robo-orion-bangladesh.html",
+    "image": "img/product/1573-digital-thermometer-module-with-external-cable-sensor-robo-orion-bangladesh.jpg",
     "alt": "Digital Thermometer Module with External Cable Sensor",
     "categories": [
       "temperature-humidity",
@@ -17,11 +17,11 @@
     "brand": "Robo Orion",
     "price": "BDT 185",
     "original_price": "BDT 230",
-    "in_stock": false,
-    "weight": 0,
-    "stock": 0,
+    "in_stock": true,
+    "weight": 0.03,
+    "stock": 150,
     "sold": 0,
-    "limitedStock": true,
+    "limitedStock": false,
     "wholesale_price": "",
     "moq": 1
   },
