@@ -5618,7 +5618,7 @@
     "sold": 0,
     "weight": 0,
     "stock": 0,
-    "limitedStock": false,
+    "limitedStock": true,
     "wholesale_price": "",
     "moq": 1
   },
